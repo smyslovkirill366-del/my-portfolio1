@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordic House — Архитектура и строительство загородных домов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                Nordic<span>House</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#steps">Производство</a></li>
+                    <li><a href="#footer">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-action">
+                <button class="btn btn-outline action-calc">Рассчитать смету</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-info">
+                    <span class="hero-subtitle">Премиальный скандинавский подход</span>
+                    <h1>Строим современные дома для жизни. Под ключ от 60 дней</h1>
+                    <p class="hero-description">
+                        Фиксируем окончательную стоимость в договоре до начала работ. Никаких скрытых расходов и увеличения сроков. Только чистая архитектура и экологичные материалы.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary" id="btn-catalog">Смотреть каталог</button>
+                        <div class="hero-badge">
+                            <span class="badge-num">10+</span>
+                            <span class="badge-txt">лет гарантии<br>по договору</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-frame">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80" alt="Современный загородный дом Nordic House" class="hero-img-element">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Популярные проекты</h2>
+                    <p class="section-subtitle">Готовые архитектурные решения с возможностью кастомизации под ваш участок</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <article class="card">
+                        <div class="card-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1549517045-bc93de075e53?auto=format&fit=crop&w=800&q=80" alt="Проект Сканди-120" class="card-img-element">
+                            <span class="card-tag">Популярный</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <h3>Сканди-120</h3>
+                                <div class="price">от 6.5 млн ₽</div>
+                            </div>
+                            <ul class="features">
+                                <li><span>Площадь:</span> <strong>120 м²</strong></li>
+                                <li><span>Комплектация:</span> <strong>Теплый контур + отделка</strong></li>
+                            </ul>
+                            <button class="btn btn-primary btn-full action-details" data-project="Сканди-120">Узнать подробнее</button>
+                        </div>
+                    </article>
+
+                    <article class="card card-featured">
+                        <div class="card-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Проект Барнхаус-М" class="card-img-element">
+                            <span class="card-tag">Флагман</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <h3>Барнхаус-М</h3>
+                                <div class="price">от 8.2 млн ₽</div>
+                            </div>
+                            <ul class="features">
+                                <li><span>Площадь:</span> <strong>150 м²</strong></li>
+                                <li><span>Комплектация:</span> <strong>Под ключ с коммуникациями</strong></li>
+                            </ul>
+                            <button class="btn btn-primary btn-full action-details" data-project="Барнхаус-М">Узнать подробнее</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80" alt="Проект Уютный Дом-80" class="card-img-element">
+                            <span class="card-tag">Миниатюрный</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-title-row">
+                                <h3>Уютный Дом-80</h3>
+                                <div class="price">от 4.1 млн ₽</div>
+                            </div>
+                            <ul class="features">
+                                <li><span>Площадь:</span> <strong>80 м²</strong></li>
+                                <li><span>Комплектация:</span> <strong>Теплый контур</strong></li>
+                            </ul>
+                            <button class="btn btn-primary btn-full action-details" data-project="Уютный Дом-80">Узнать подробнее</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="steps" class="steps">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Как мы работаем</h2>
+                    <p class="section-subtitle">Прозрачный процесс реализации вашей идеи от чертежа до передачи ключей</p>
+                </div>
+                
+                <div class="steps-timeline">
+                    <div class="step-card">
+                        <div class="step-header">
+                            <span class="step-number">01</span>
+                            <span class="step-icon">📐</span>
+                        </div>
+                        <h3>Проектирование</h3>
+                        <p>Детально прорабатываем архитектурные решения, делаем точную посадку дома на участок с учетом инсоляции и рельефа.</p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-header">
+                            <span class="step-number">02</span>
+                            <span class="step-icon">🏗️</span>
+                        </div>
+                        <h3>Производство и монтаж</h3>
+                        <p>Изготавливаем элементы каркаса на сухом автоматизированном производстве. Профессионально собираем дом на участке за несколько недель.</p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-header">
+                            <span class="step-number">03</span>
+                            <span class="step-icon">🔑</span>
+                        </div>
+                        <h3>Сдача объекта</h3>
+                        <p>Проводим независимый технадзор, завершаем чистовую отделку, подключаем инженерные сети и сдаем вам готовый дом.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <div class="footer-brand">Nordic<span>House</span></div>
+                <p class="footer-desc">Строим дома, которые передаются по наследству. Современная скандинавская эстетика в российских реалиях.</p>
+                
+                <address class="footer-address">
+                    <div class="address-item">
+                        <span class="label">Офис продаж:</span>
+                        <span class="value">г. Москва, ул. Новый Арбат, д. 1</span>
+                    </div>
+                    <div class="address-item">
+                        <span class="label">Телефон:</span>
+                        <a href="tel:+74950000000" class="value link">+7 (495) 000-00-00</a>
+                    </div>
+                    <div class="address-item">
+                        <span class="label">Почта:</span>
+                        <a href="mailto:info@nordichouse.ru" class="value link">info@nordichouse.ru</a>
+                    </div>
+                </address>
+                <p class="copyright">© 2026 Nordic House. Все права защищены.</p>
+            </div>
+            
+            <div class="footer-map-container">
+                <div class="map-wrapper">
+                    <div class="map-fallback">
+                        <div class="map-marker"></div>
+                        <span>Интерактивная карта проезда<br>(место для интеграции API Яндекс.Карт)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-window">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div class="modal-body" id="modal-content-form">
+                <h3 id="modal-title">Обсудить проект</h3>
+                <p id="modal-subtitle">Оставьте ваши контакты, и наш ведущий архитектор свяжется с вами для детальной консультации.</p>
+                
+                <form class="modal-form" id="order-form">
+                    <input type="hidden" id="form-source" value="Общая заявка">
+                    
+                    <div class="form-group">
+                        <label for="user-name">Ваше имя</label>
+                        <input type="text" id="user-name" required placeholder="Константин">
+                    </div>
+                    <div class="form-group">
+                        <label for="user-phone">Телефон</label>
+                        <input type="tel" id="user-phone" required placeholder="+7 (999) 000-00-00">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Отправить запрос</button>
+                </form>
+            </div>
+            
+            <div class="modal-body modal-success-screen" id="modal-content-success">
+                <div class="success-icon">✓</div>
+                <h3>Заявка принята!</h3>
+                <p>Спасибо. Мы уже изучаем детали и перезвоним вам в течение 30 минут для подтверждения времени консультации.</p>
+                <button class="btn btn-primary" id="success-close-btn">Отлично</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnCatalog = document.getElementById('btn-catalog');
+            const projectsSection = document.getElementById('projects');
+            
+            if(btnCatalog && projectsSection) {
+                btnCatalog.addEventListener('click', () => {
+                    projectsSection.scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+
+            const modal = document.getElementById('modal');
+            const modalCloseBtn = document.getElementById('modal-close-btn');
+            const successCloseBtn = document.getElementById('success-close-btn');
+            const formSource = document.getElementById('form-source');
+            const modalTitle = document.getElementById('modal-title');
+            const modalSubtitle = document.getElementById('modal-subtitle');
+            const orderForm = document.getElementById('order-form');
+            
+            const formContainer = document.getElementById('modal-content-form');
+            const successContainer = document.getElementById('modal-content-success');
+
+            const openModal = (title, subtitle, sourceValue) => {
+                modalTitle.textContent = title;
+                modalSubtitle.textContent = subtitle;
+                formSource.value = sourceValue;
+                formContainer.style.display = 'block';
+                successContainer.style.display = 'none';
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            };
+
+            const closeModal = () => {
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+                orderForm.reset();
+            };
+
+            document.querySelectorAll('.action-calc').forEach(button => {
+                button.addEventListener('click', () => {
+                    openModal(
+                        'Расчет стоимости сметы', 
+                        'Заполните форму, чтобы получить индивидуальный детальный расчет стоимости материалов и монтажных работ под ваш бюджет.',
+                        'Кнопка: Рассчитать смету в шапке'
+                    );
+                });
+            });
+
+            document.querySelectorAll('.action-details').forEach(button => {
+                button.addEventListener('click', (e) => {
+                    const projectName = e.target.getAttribute('data-project') || 'Выбранный проект';
+                    openModal(
+                        `Спецификация проекта ${projectName}`, 
+                        `Оставьте заявку, чтобы получить полную архитектурную планировку, разрез стен и актуальные варианты комплектации для проекта ${projectName}.`,
+                        `Проект: ${projectName}`
+                    );
+                });
+            });
+
+            modalCloseBtn.addEventListener('click', closeModal);
+            successCloseBtn.addEventListener('click', closeModal);
+            
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+
+            orderForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formContainer.style.display = 'none';
+                successContainer.style.display = 'flex';
+            });
+        });
+    </script>
+</body>
+</html>
